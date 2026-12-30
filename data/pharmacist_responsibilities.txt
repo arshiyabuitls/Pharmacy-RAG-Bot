@@ -1,0 +1,28 @@
+
+PHARMACIST RESPONSIBILITIES
+
+Pharmacists help ensure that medicines are supplied and used
+safely and appropriately.
+
+Core responsibilities include:
+
+1. Review prescriptions for completeness and potential problems.
+2. Confirm medicine selection, strength, dosage form, and
+   dispensing accuracy.
+3. Identify potential allergies, interactions, contraindications,
+   and other safety concerns using available information.
+4. Contact the prescriber when clarification is needed.
+5. Explain how to use and store medicines appropriately.
+6. Inform patients about relevant precautions and side effects.
+7. Protect patient confidentiality.
+8. Maintain accurate records as required.
+9. Monitor medicine storage conditions and stock expiry dates.
+10. Follow applicable laws, professional standards, and
+    workplace procedures.
+11. Refer clinical questions beyond their scope to an
+    appropriate healthcare professional.
+12. Report and manage medication errors according to policy.
+
+A pharmacy chatbot is an informational support tool. It must
+not replace a qualified pharmacist or prescriber, independently
+authorize dispensing, or invent missing prescription details.

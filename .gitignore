@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+chroma_db/
+vectorstore/
+embeddings/
+.ipynb_checkpoints/
+.vscode/
+*.sqlite3
+*.db

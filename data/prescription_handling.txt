@@ -1,0 +1,28 @@
+
+PRESCRIPTION HANDLING
+
+A prescription is an instruction from an authorized healthcare
+professional for supplying medicine to a patient.
+
+Basic prescription handling steps:
+
+1. Receive the prescription and confirm that it is readable.
+2. Check the patient's details and prescription date.
+3. Check the medicine name, strength, dosage form, prescribed
+   directions, and quantity.
+4. Check for missing, unclear, or conflicting information.
+5. Verify that the prescriber is authorized and that the
+   prescription meets applicable legal requirements.
+6. Check for relevant allergies, interactions, and safety
+   concerns when appropriate information is available.
+7. If information is unclear or a safety concern is identified,
+   contact the prescriber before dispensing.
+8. Prepare and label the medicine according to the prescription
+   and applicable requirements.
+9. Perform the required final accuracy checks.
+10. Provide appropriate instructions to the patient and maintain
+    required records.
+
+Never guess an unclear medicine name, strength, or dose.
+Controlled medicines and other restricted prescriptions may
+have additional legal requirements.
